@@ -1,0 +1,19 @@
+# Python virtual environments
+nlp_env/
+venv/
+.venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+
+# VS Code settings (optional)
+.vscode/
