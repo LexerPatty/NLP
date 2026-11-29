@@ -1,0 +1,3 @@
+PIPELINE 
+
+Data Acusition (Load the data) -> Text Preprossing  -> Text Vectorization -> Moduling (Apply ML and DL Algo) -> Evaluation -> Deployment
